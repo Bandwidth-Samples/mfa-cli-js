@@ -10,6 +10,6 @@
   "author": "Bandwidth",
   "license": "MIT",
   "dependencies": {
-    "bandwidth-sdk": "8.3.1"
+    "bandwidth-sdk": "9.1.1"
   }
 }
